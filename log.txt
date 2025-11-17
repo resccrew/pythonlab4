@@ -1,0 +1,20 @@
+2025-11-17 10:00:00 INFO Start application
+2025-11-17 10:00:01 WARNING Low disk space
+2025-11-17 10:00:02 ERROR Failed to open socket
+2025-11-17 10:00:03 INFO User login: alice
+2025-11-17 10:00:04 INFO Fetching data
+2025-11-17 10:00:05 WARNING High memory usage
+2025-11-17 10:00:06 ERROR Timeout while connecting
+2025-11-17 10:00:07 INFO Cache warmed
+2025-11-17 10:00:08 INFO Background job started
+2025-11-17 10:00:09 ERROR Database locked
+2025-11-17 10:00:10 WARNING Deprecated API used
+2025-11-17 10:00:11 INFO Metrics updated
+2025-11-17 10:00:12 ERROR Permission denied
+2025-11-17 10:00:13 INFO Session refreshed
+2025-11-17 10:00:14 WARNING Slow response detected
+2025-11-17 10:00:15 INFO File saved
+2025-11-17 10:00:16 INFO Cleanup completed
+2025-11-17 10:00:17 ERROR Unhandled exception occurred
+2025-11-17 10:00:18 WARNING Retrying request
+2025-11-17 10:00:19 INFO Shutdown sequence initiated

@@ -1,0 +1,24 @@
+Praca laboratoryjna: leniwa Analiza dzienników w Pythonie
+
+Cel
+- Zaimplementuj przetwarzanie dzienników linia po linii z generatorami i porównaj zużycie pamięci ze zwykłą listą.
+
+Realizowanie
+- czytaj_linie( nazwa_pliku): odczytuje plik wiersz po wierszu i zwraca wiersze.
+- filtruj_logi( gen, poziom): pomija wiersze zawierające dany poziom (np. ERROR).
+- licz_statyki( gen): zlicza liczbę INFO, WARNING, ERROR i zwraca słownik ze statystykami.
+- Porównanie pamięci wykonane przez sys.getsizeof dla listy i generatora.
+
+Dane do sprawdzenia
+- Plik log.txt zawiera 20 wierszy z poziomami INFO, WARNING i ERROR.
+
+Wyniki uruchomienia
+- Rozmiar listy: 248 B
+- Rozmiar alternatora: 232 B
+- Statystyki: INFO=10, WARNING=5, ERROR=5
+- Liczba wierszy z ERROR: 5
+
+Wyprowadzenie
+- Przy małym pliku różnica sys.getsizeof jest mały, ponieważ mierzy się rozmiar kontenera, a nie całkowitą objętość wszystkich wierszy.
+- Lista przechowuje wszystkie elementy naraz; gdy plik rośnie, jego rozmiar rośnie proporcjonalnie do liczby wierszy.
+- Generator przechowuje tylko stan iteracji; jego rozmiar jest prawie stały niezależnie od rozmiaru pliku, dzięki czemu podejście "leniwego" przetwarzania jest bardziej wydajne w pamięci na dużych logach.
